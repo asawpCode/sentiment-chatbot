@@ -1,0 +1,15 @@
+# Web framework
+flask>=3.0.0
+
+# VADER sentiment analysis
+vaderSentiment>=3.3.2
+
+# HuggingFace Transformers + PyTorch (CPU-only; swap torch for torch+cu118 for GPU)
+transformers>=4.40.0
+torch>=2.2.0
+
+# Tokenizers (required by transformers)
+tokenizers>=0.19.0
+
+# Optional: faster JSON serialization for Flask responses
+orjson>=3.10.0

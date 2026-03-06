@@ -1,0 +1,194 @@
+{
+  "conversations": [
+    {
+      "id": 1,
+      "category": "billing",
+      "expected_sentiment": "NEGATIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I was charged twice for my subscription this month and nobody has helped me fix it. This is absolutely unacceptable!"
+        },
+        {
+          "role": "agent",
+          "text": "I sincerely apologize for the double charge. I can see the duplicate transaction and I will process a full refund immediately."
+        },
+        {
+          "role": "customer",
+          "text": "This has happened before. I'm seriously considering cancelling my account if this keeps happening."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "shipping",
+      "expected_sentiment": "POSITIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "My order arrived two days early and the packaging was perfect. Everything is exactly as described!"
+        },
+        {
+          "role": "agent",
+          "text": "That's wonderful to hear! We're so glad your order arrived safely and on time."
+        },
+        {
+          "role": "customer",
+          "text": "I'll definitely be ordering again. Five stars from me!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "technical_support",
+      "expected_sentiment": "NEGATIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "Your app keeps crashing every time I try to upload a file. I've reinstalled it three times and the problem persists."
+        },
+        {
+          "role": "agent",
+          "text": "I'm sorry to hear you're experiencing this. Could you please tell me your device model and operating system version?"
+        },
+        {
+          "role": "customer",
+          "text": "iPhone 14, iOS 17.2. This is really frustrating — I need this feature for work."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "account",
+      "expected_sentiment": "NEUTRAL",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I need to update my email address on the account. The current one is no longer active."
+        },
+        {
+          "role": "agent",
+          "text": "Sure, I can help you update that. Please verify your identity with the last four digits of the phone number on the account."
+        },
+        {
+          "role": "customer",
+          "text": "It's 4821. Can you confirm once the change has been made?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "product_feedback",
+      "expected_sentiment": "POSITIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I just wanted to say that your customer service team went above and beyond to resolve my issue last week. Truly impressive!"
+        },
+        {
+          "role": "agent",
+          "text": "Thank you so much for taking the time to share this! We really appreciate your kind words."
+        },
+        {
+          "role": "customer",
+          "text": "You've earned a loyal customer. Keep up the great work!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "returns",
+      "expected_sentiment": "NEGATIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "The product I received is completely different from what was shown on the website. The color is wrong and the size is too small."
+        },
+        {
+          "role": "agent",
+          "text": "I apologize for the discrepancy. I'd like to arrange a free return and send you the correct item right away."
+        },
+        {
+          "role": "customer",
+          "text": "Fine, but I hope it doesn't take as long as the first order. That took almost three weeks."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "subscription",
+      "expected_sentiment": "NEUTRAL",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I'd like to know what the difference is between the Basic and Pro plans before I decide which one to choose."
+        },
+        {
+          "role": "agent",
+          "text": "The Basic plan includes up to 5 users and 10 GB storage. The Pro plan supports unlimited users and 100 GB storage, plus priority support."
+        },
+        {
+          "role": "customer",
+          "text": "And the pricing? Are there discounts for annual billing?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "delivery",
+      "expected_sentiment": "NEGATIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "My package has been marked as delivered but I never received it. This is the second time this has happened with your courier."
+        },
+        {
+          "role": "agent",
+          "text": "I'm very sorry to hear that. I'll open an investigation with the courier immediately and contact you within 24 hours with an update."
+        },
+        {
+          "role": "customer",
+          "text": "I cannot believe this keeps happening. I want a refund if the package isn't found by tomorrow."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "onboarding",
+      "expected_sentiment": "POSITIVE",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I just signed up and I'm really impressed with how intuitive the dashboard is. The onboarding tutorial was super helpful."
+        },
+        {
+          "role": "agent",
+          "text": "Welcome aboard! We're thrilled you're having a great start. Let us know if you have any questions as you explore the platform."
+        },
+        {
+          "role": "customer",
+          "text": "Will do. So far this looks like exactly what my team has been looking for."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "password_reset",
+      "expected_sentiment": "NEUTRAL",
+      "messages": [
+        {
+          "role": "customer",
+          "text": "I'm not receiving the password reset email. I've checked my spam folder and it's not there either."
+        },
+        {
+          "role": "agent",
+          "text": "I can resend the reset link to the email on file, or I can verify your identity and reset it manually. Which would you prefer?"
+        },
+        {
+          "role": "customer",
+          "text": "Please try resending it. I'll wait a few minutes and check again."
+        }
+      ]
+    }
+  ]
+}

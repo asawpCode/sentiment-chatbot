@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.tgz
+*.tar.gz
+.env
+.claude/
+alerts/alert_log.json
